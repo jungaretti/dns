@@ -1,11 +1,10 @@
 domain: jungaretti.com
 records:
-  # Google Search Console
-  - type: TXT
-    host: jungaretti.com
-    content: google-site-verification=Jmb9KsqosrJktEYPAFSKF0SJYPHgsQikLSpxTmnU1bY
+  - type: CNAME
+    host: dantini.jungaretti.com
+    content: spicysafe.synology.me
     ttl: 600
-    notes: Google verification
+    notes: Dantini
   # Vercel
   - type: A
     host: jungaretti.com
@@ -62,6 +61,12 @@ records:
     content: v=spf1 include:spf.messagingengine.com ?all
     ttl: 600
     notes: Fastmail
+  # Google Search Console
+  - type: TXT
+    host: jungaretti.com
+    content: google-site-verification=Jmb9KsqosrJktEYPAFSKF0SJYPHgsQikLSpxTmnU1bY
+    ttl: 600
+    notes: Google verification
   # Microsoft Entra ID
   - type: TXT
     host: mscloud.jungaretti.com
